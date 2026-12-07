@@ -19,3 +19,33 @@
   height: auto;
   background: #17121b;
 }
+
+.gig-photos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.25fr);
+  gap: 1.25rem;
+  max-width: 62rem;
+  margin: 1.25rem 0;
+}
+.gig-photos figure {
+  margin: 0;
+}
+.gig-photos .photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: auto;
+  border-radius: 4px;
+}
+.gig-photos img {
+  display: block;
+  height: auto;
+}
+.gig-photos figcaption {
+  margin-top: .5rem;
+  color: var(--muted);
+}
+@media (max-width: 600px) {
+  .gig-photos {
+    grid-template-columns: 1fr;
+  }
+}
